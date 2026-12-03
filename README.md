@@ -38,7 +38,7 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Amar733&theme=radical" alt="Activity Graph" />
 </p>
 
-## 📂 Projects & Languages Used
+## 📂 Projects & Languages Used.
 
 ### 📝 Notes App
 `JavaScript` `Node.js` `JWT` `Express`
